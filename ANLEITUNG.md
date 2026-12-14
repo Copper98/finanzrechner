@@ -49,6 +49,13 @@ Tipp: Wenn du dich am PC mit einem Microsoft-Konto anmeldest, nutzt du am iPhone
 5. **„Tresor von meinem anderen Gerät übernehmen“** antippen → im Dateifenster **Durchsuchen** → unter „Freigegeben“ deinen PC → Ordner `Finanzrechner` → Datei `finanzrechner.finanztresor`.
 6. Masterpasswort eingeben. Danach **Passkey einrichten** → Face ID.
 
+### Falls es hakt
+
+- **Datei nicht zu finden:** Im Auswahlfenster des Finanzrechners oben links mit **‹** ganz zurück zu „Durchsuchen“ gehen und nach unten scrollen bis **„Freigegeben“**. Dort steht dein PC (z. B. `10.233.71.226`). „Auf meinem iPhone“ ist der falsche Ort.
+- **„Nur Lesen“:** Auf der obersten Ebene des Servers (Liste der freigegebenen Ordner) ist das normal. Steht es auch **im Ordner** `Finanzrechner`, kann das iPhone später nichts zurückschreiben. Dann am PC: Rechtsklick auf den Ordner → Eigenschaften → Freigabe → Erweiterte Freigabe → **Berechtigungen** → deinem Benutzer „Vollzugriff“ bzw. „Ändern“ erlauben. Zusätzlich im Reiter **Sicherheit** prüfen, dass dein Benutzer „Ändern“ darf.
+- **Server nicht erreichbar:** iPhone muss im selben WLAN sein (nicht 5G/LTE) und der PC eingeschaltet.
+- **Alternative ohne Freigabe:** die kostenlose App **LocalSend** (Windows und iPhone) schickt die Datei direkt über das WLAN.
+
 ## 5. Abgleichen im Alltag
 
 - **PC:** Abgleich → „Jetzt abgleichen“. Liest die Datei, führt zusammen und schreibt den neuen Stand zurück.
