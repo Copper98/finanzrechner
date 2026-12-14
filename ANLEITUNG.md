@@ -44,9 +44,9 @@ Tipp: Wenn du dich am PC mit einem Microsoft-Konto anmeldest, nutzt du am iPhone
 
 1. Adresse in **Safari** öffnen.
 2. Teilen-Symbol → **„Zum Home-Bildschirm“**.
-3. App vom Home-Bildschirm starten (wichtig: immer von dort, nicht aus Safari).
-4. **„Tresor von meinem anderen Gerät übernehmen“** antippen.
-5. In der Dateien-App: ⋯ → **„Mit Server verbinden“** → `smb://192.168.178.20` (deine PC-Adresse) → mit Windows-Benutzer anmelden → Ordner `Finanzrechner` → Datei `finanzrechner.finanztresor` wählen.
+3. **PC als Server in der Dateien-App hinzufügen (einmalig):** Öffne die App **Dateien** (nicht den Finanzrechner) → unten **Durchsuchen** → oben rechts **⋯** → **„Mit Server verbinden“** → `smb://192.168.178.20` (deine PC-Adresse) → **Verbinden** → „Registrierter Benutzer“ mit Windows-Benutzername und Passwort. Der PC erscheint danach unter **„Freigegeben“**.
+4. App vom Home-Bildschirm starten (wichtig: immer von dort, nicht aus Safari).
+5. **„Tresor von meinem anderen Gerät übernehmen“** antippen → im Dateifenster **Durchsuchen** → unter „Freigegeben“ deinen PC → Ordner `Finanzrechner` → Datei `finanzrechner.finanztresor`.
 6. Masterpasswort eingeben. Danach **Passkey einrichten** → Face ID.
 
 ## 5. Abgleichen im Alltag

@@ -1,6 +1,6 @@
 import * as V from './vault.js';
 import * as C from './crypto.js';
-import { esc, toast, modal, pickFile, confirmDialog } from './ui.js';
+import { esc, toast, modal, pickFile, confirmDialog, TRESOR_ACCEPT } from './ui.js';
 import { hideTip } from './charts.js';
 import * as dashboard from './views/dashboard.js';
 import * as transactions from './views/transactions.js';
@@ -101,7 +101,7 @@ async function showLock() {
   });
   const fromFile = app.querySelector('[data-fromfile]');
   if (fromFile) fromFile.addEventListener('click', async () => {
-    const file = await pickFile('');
+    const file = await pickFile(TRESOR_ACCEPT);
     if (!file) return;
     try {
       const f = V.parseFile(await file.text());

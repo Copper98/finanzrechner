@@ -197,3 +197,6 @@ export function pickFile(accept, multiple = false) {
     input.click();
   });
 }
+
+// Nur Dateien (keine Fotomediathek/Kamera) im Auswahlmenü anbieten – wichtig fürs iPhone
+export const TRESOR_ACCEPT = '.finanztresor,application/octet-stream,application/json';

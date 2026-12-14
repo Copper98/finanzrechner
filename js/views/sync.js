@@ -1,6 +1,6 @@
 import * as V from '../vault.js';
 import { db } from '../db.js';
-import { esc, toast, pickFile, download, passwordDialog, todayISO } from '../ui.js';
+import { esc, toast, pickFile, download, passwordDialog, todayISO, TRESOR_ACCEPT } from '../ui.js';
 
 const FILE_NAME = 'finanzrechner.finanztresor';
 const hasFSA = 'showSaveFilePicker' in window;
@@ -47,7 +47,7 @@ export async function render(root) {
     download(await V.exportFile(), `finanzrechner-sicherung-${todayISO()}.finanztresor`);
   });
   root.querySelectorAll('[data-import]').forEach((b) => b.addEventListener('click', async () => {
-    const file = await pickFile('');
+    const file = await pickFile(TRESOR_ACCEPT);
     if (!file) return;
     await mergeText(await file.text());
     render(root);
